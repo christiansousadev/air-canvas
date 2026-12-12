@@ -1,0 +1,17 @@
+[
+  {
+    "tipo": "retangulo",
+    "cor": "#1759C4",
+    "largura": 6
+  },
+  {
+    "tipo": "linha",
+    "cor": "#1759C4",
+    "largura": 6
+  },
+  {
+    "tipo": "circulo",
+    "cor": "#16815D",
+    "largura": 12
+  }
+]
